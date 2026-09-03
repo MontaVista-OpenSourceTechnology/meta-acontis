@@ -1,0 +1,7 @@
+define KFEATURE_NAME "core-isolation"
+
+define KFEATURE_DESCRIPTION "Enable core isolation kernel"
+
+define KFEATURE_COMPATIBILITY all
+
+kconf non-hardware core-isolation.cfg

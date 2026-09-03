@@ -1,7 +1,0 @@
-define KFEATURE_NAME "preempt-rt"
-
-define KFEATURE_DESCRIPTION "Enable PREEMPT_RT kernel"
-
-define KFEATURE_COMPATIBILITY all
-
-kconf non-hardware preempt-rt.cfg

@@ -1,3 +1,0 @@
-[submodule "recipes-kernel/kernel-module-atemsys/files"]
-	path = recipes-kernel/kernel-module-atemsys/files
-	url = ../../acontis/atemsys.git
